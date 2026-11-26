@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore custom Minecraft models by Crits.">
+  <meta name="theme-color" content="#000000">
+  <title>Crits | Minecraft Modeler</title>
+  <link rel="stylesheet" href="style.css?v=gallery">
+  <script src="portfolio.js?v=gallery" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#work">Skip to models</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="#top"><span class="mark" aria-hidden="true"></span>Crits</a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Models</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Crits</h1>
+        <p class="specialty">Minecraft modeler</p>
+        <p class="intro">I make custom 3D models for Minecraft. This collection brings together four of my fantasy weapon designs.</p>
+        <a class="action" href="#work">Explore models</a>
+      </div>
+      <figure class="feature">
+        <div class="preview water-sword"><img src="water-sword.png" data-animated="water-sword.gif" width="1031" height="908" alt="Blue sword with floating droplets, a leafy guard, and a wrapped handle"></div>
+        <figcaption><span>Featured model</span><strong>Water Sword</strong></figcaption>
+      </figure>
+    </section>
+
+    <section id="work" class="collection" aria-labelledby="work-title">
+      <div class="section-header">
+        <h2 id="work-title">Model collection</h2>
+        <button class="motion" type="button" hidden>Pause animations</button>
+      </div>
+      <div class="gallery">
+      <figure class="model">
+        <div class="preview water-sword"><img src="water-sword.png" data-animated="water-sword.gif" width="1031" height="908" alt="Blue sword with floating droplets, a leafy guard, and a wrapped handle"></div>
+        <figcaption>
+          <span class="model-type">Sword</span>
+          <h3>Water Sword</h3>
+          <p>A blue blade framed by floating droplets and a leafy guard.</p>
+          <button type="button" class="open-model" aria-label="Open Water Sword preview" hidden><span aria-hidden="true">+</span></button>
+        </figcaption>
+      </figure>
+      <figure class="model">
+        <div class="preview ancient-blade"><img src="ancient-blade.png" data-animated="ancient-blade.gif" width="640" height="900" alt="Olive-green sword with angular markings and an offset guard"></div>
+        <figcaption>
+          <span class="model-type">Sword</span>
+          <h3>Ancient Blade</h3>
+          <p>Olive-green markings, a jagged tip, and an offset guard.</p>
+          <button type="button" class="open-model" aria-label="Open Ancient Blade preview" hidden><span aria-hidden="true">+</span></button>
+        </figcaption>
+      </figure>
+      <figure class="model">
+        <div class="preview crimson-blade"><img src="crimson-blade.png" data-animated="crimson-blade.gif" width="640" height="900" alt="Broad red blade with a dark, faceted guard"></div>
+        <figcaption>
+          <span class="model-type">Sword</span>
+          <h3>Crimson Blade</h3>
+          <p>A broad red blade with a dark, faceted guard.</p>
+          <button type="button" class="open-model" aria-label="Open Crimson Blade preview" hidden><span aria-hidden="true">+</span></button>
+        </figcaption>
+      </figure>
+      <figure class="model">
+        <div class="preview frost-axe"><img src="frost-axe.png" data-animated="frost-axe.gif" width="620" height="800" alt="Double-headed blue axe with pale edges and a long dark grip"></div>
+        <figcaption>
+          <span class="model-type">Axe</span>
+          <h3>Frost Axe</h3>
+          <p>A double-headed blue axe with pale edges and a dark grip.</p>
+          <button type="button" class="open-model" aria-label="Open Frost Axe preview" hidden><span aria-hidden="true">+</span></button>
+        </figcaption>
+      </figure>
+      </div>
+    </section>
+  </main>
+  <footer id="contact" class="wrap contact">
+    <div><h2>Get in touch</h2><p>Find me on Discord as <strong>_critss</strong>.</p></div>
+    <div class="contact-actions">
+      <button class="action copy" type="button" hidden>Copy Discord handle</button>
+      <output id="copy-status" aria-live="polite"></output>
+    </div>
+  </footer>
+
+  <dialog class="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-header">
+      <h2 id="viewer-title"></h2>
+      <form method="dialog"><button class="close" type="submit">Close</button></form>
+    </div>
+    <div class="viewer-stage"></div>
+    <p class="viewer-caption"></p>
+  </dialog>
+</body>
+</html>
